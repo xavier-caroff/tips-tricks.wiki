@@ -1,4 +1,4 @@
-# Reason Why
+## Reason Why
 
 Ever get the dreaded error:
 ```
@@ -8,11 +8,11 @@ With the first iterations of Raspberry Pi the Model A comes with 256mb of memory
 
 *Insert reason why swap on flash-based memory is bad here.
 
-# Limitations
+## Limitations
 
 The Raspbian distribution comes with a 100mb swapfile. This is actually a bit on the small side. A general rule of thumb is swapfile size should be about twice as much as the available RAM on the machine. In the examples below I have a Raspberry Pi B+. So the amount of swap I use is 1024mb.
 
-# Commands
+## Commands
 
 We will change the configuration in the file */etc/dphys-swapfile *:
 ```
